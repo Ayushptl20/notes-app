@@ -1,9 +1,24 @@
-# Notes App
-HTML, CSS, JavaScript, Python (Flask) and MongoDB.
+Notes Web Application
 
-1. Install Python and MongoDB Community Server, and start MongoDB.
-2. In this folder run: pip install -r requirements.txt
-3. Run: python app.py
-4. Open http://127.0.0.1:5000
+A simple full-stack web application for managing personal notes, built with HTML, CSS, JavaScript, Python (Flask), and MongoDB.
 
-The files in `static` must stay inside that folder.
+ Features
+- User registration, login, and logout
+- Session-based authentication
+- Add and delete personal notes
+- Persistent storage using MongoDB
+
+ Tech Stack
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python (Flask)
+- Database: MongoDB
+
+ Project Structure
+notes-app/
+├── app.py
+├── requirements.txt
+├── README.md
+└── static/
+    ├── index.html
+    ├── script.js
+    └── style.css
