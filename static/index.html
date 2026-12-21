@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Notes</h1>
+    <button id="logout" hidden>Log out</button>
+  </header>
+  <p id="message" role="alert"></p>
+
+  <form id="auth" hidden>
+    <input id="username" placeholder="Username" autocomplete="username" required>
+    <input id="password" type="password" placeholder="Password" autocomplete="current-password" required>
+    <button value="login">Log in</button>
+    <button value="register" class="plain">Create account</button>
+  </form>
+
+  <main id="app" hidden>
+    <form id="note-form">
+      <input id="title" placeholder="Title" maxlength="100">
+      <textarea id="content" placeholder="Write your note" rows="4" maxlength="5000"></textarea>
+      <button>Add note</button>
+    </form>
+    <section id="notes"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

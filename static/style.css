@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { max-width: 760px; margin: auto; padding: 20px; font-family: Verdana, sans-serif;
+       background: #e9eef6; color: #14213d; }
+header { display: flex; justify-content: space-between; align-items: center; }
+form { display: grid; gap: 10px; }
+#auth { max-width: 340px; margin: auto; }
+input, textarea, button { font: inherit; padding: 11px; border-radius: 6px; border: 1px solid #9aa8c0; }
+textarea { resize: vertical; }
+button { background: #1f4fbf; color: #fff; border-color: #1f4fbf; cursor: pointer; }
+button.plain { background: transparent; color: #1f4fbf; }
+#message { color: #b00020; min-height: 1.4em; }
+#notes { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin-top: 24px; }
+article { background: #fff6a8; padding: 14px; overflow-wrap: anywhere; border-bottom: 3px solid #d9c94a; }
+article h2 { font-size: 1.05rem; margin-top: 0; }
+article p { white-space: pre-wrap; }
